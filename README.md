@@ -7,6 +7,10 @@ Dosen Pengampu: Fahtul Hafidh S.Kom., M.Kom.
 ## 📌 Anggota Kelompok
 Muhammad Adi Pratama Akasela (2410010388) Backend & Frontend
 M.Ridhoni Akbar (2410010376) Database & Statitik
+Wira Yudha Pamuji (2410010396)
+Muhammad Yusuf (2410010526)
+Muhammad Abdi Nur Salam (2410010482)
+Muhammad Roby Hablirrohman (2410010418)
 
 ---
 
