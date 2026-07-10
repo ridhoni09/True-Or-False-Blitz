@@ -15,9 +15,7 @@ Muhammad Roby Hablirrohman (2410010418)
 ---
 
 ## 🔗 Link Penting
-* 📺 [Video Demo Aplikasi](https://youtu.be/PTMh2_0_VHA)
 * 📄 [Download Proposal Proyek - Monster Blitzz (PDF))](./docs/Kel%206%20Cloud.pdf)
-* 📑 [Download Laporan Akhir Kelompok 6 (PDF)](./docs/Laporan%20Akhir%20Kelompok%206.pdf)
 * 📊 [Download Slide Presentasi - Monster Blitzz (PDF)](./docs/TOF-Quiz-Monster-Blitzz.pdf)
 
 ---
